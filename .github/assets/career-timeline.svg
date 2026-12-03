@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="205" viewBox="0 0 1100 205" role="img" aria-label="Career &amp; Academic Milestone Timeline (2017 to 2028)">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A0E"/>
+      <stop offset="100%" stop-color="#0A141A"/>
+    </linearGradient>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A4A"/>
+      <stop offset="55%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.8" fill="#1B3340" fill-opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1099" height="204" rx="18" fill="url(#bg)" stroke="#182E3A" stroke-width="1"/>
+  <rect x="1" y="1" width="1098" height="203" rx="17" fill="url(#dots)"/>
+
+  <text x="26" y="32" fill="#34D399" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">MILESTONE TIMELINE · EDUCATION &amp; CAREER</text>
+  <text x="1074" y="32" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">2017 ───────────────▶ 2028</text>
+
+  <!-- Main Track -->
+  <line x1="60" y1="106" x2="1040" y2="106" stroke="url(#trackGrad)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Milestone 1: 2017-19 ISTA NTIC -->
+  <g transform="translate(76, 106)">
+    <circle r="5.5" fill="#091319" stroke="#2DD4BF" stroke-width="2"/>
+    <text y="-28" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">2017–19</text>
+    <text y="-13" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">ISTA NTIC</text>
+    <text y="24" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">IT Development</text>
+    <text y="38" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', sans-serif" font-size="10">C# / .NET · SQL</text>
+  </g>
+
+  <!-- Milestone 2: 2019-24 E-Market -->
+  <g transform="translate(242, 106)">
+    <circle r="5.5" fill="#091319" stroke="#2DD4BF" stroke-width="2"/>
+    <text y="-28" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">2019–24</text>
+    <text y="-13" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">E-Market Solutions</text>
+    <text y="24" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Automation Dev</text>
+    <text y="38" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', sans-serif" font-size="10">Python · Selenium</text>
+  </g>
+
+  <!-- Milestone 3: 2020 & 2022 EFET + Master ENCG -->
+  <g transform="translate(420, 106)">
+    <circle r="5.5" fill="#091319" stroke="#14B8A6" stroke-width="2"/>
+    <text y="-28" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">2020 · 2022</text>
+    <text y="-13" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">EFET + Master ENCG</text>
+    <text y="24" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">B.Sc CS &amp; Networks</text>
+    <text y="38" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', sans-serif" font-size="10">Master Business Eng.</text>
+  </g>
+
+  <!-- Milestone 4: 2024 ISTQB & ENS Fès -->
+  <g transform="translate(612, 106)">
+    <circle r="6" fill="#091319" stroke="#10B981" stroke-width="2.2"/>
+    <text y="-28" text-anchor="middle" fill="#2DD4BF" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600">2024–26</text>
+    <text y="-13" text-anchor="middle" fill="#F1F5F9" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">ISTQB® &amp; ENS Fès</text>
+    <text y="24" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">CTFL Certified (GASQ)</text>
+    <text y="38" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', sans-serif" font-size="10">Academic Web Platform</text>
+  </g>
+
+  <!-- Milestone 5: 2025-28 UPF State Engineer -->
+  <g transform="translate(808, 106)">
+    <circle r="6" fill="#091319" stroke="#10B981" stroke-width="2.2"/>
+    <text y="-28" text-anchor="middle" fill="#34D399" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600">2025–28</text>
+    <text y="-13" text-anchor="middle" fill="#F1F5F9" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">UPF State Engineer</text>
+    <text y="24" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Computer Engineering</text>
+    <text y="38" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', sans-serif" font-size="10">ENCG ERP Flagship PFA</text>
+  </g>
+
+  <!-- Milestone 6: 2026 ENCG Fès + 3x AI Awards -->
+  <g transform="translate(996, 106)">
+    <circle r="7" fill="#10B981"/>
+    <circle r="11" fill="none" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.5"/>
+    <text y="-28" text-anchor="middle" fill="#6EE7B7" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="700">2026 · NOW</text>
+    <text y="-13" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="11.8" font-weight="700">ENCG Fès + 3× AI</text>
+    <text y="24" text-anchor="middle" fill="#A7F3D0" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="600">Apogée &amp; Portal QA</text>
+    <text y="38" text-anchor="middle" fill="#6EE7B7" font-family="'Segoe UI', sans-serif" font-size="10">Gemma 1st · NASA · Rally</text>
+  </g>
+</svg>
