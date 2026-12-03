@@ -47,9 +47,9 @@
 
 ### About
 
-Hi, I'm **Radouane**, a software developer and IT specialist based in **Fès, Morocco**.
+Hi, I'm **Radouane**, a **Computer Engineer (Génie Informatique)** and **Full-Stack Developer** based in **Fès, Morocco**.
 
-I currently work at **ENCG Fès (USMBA)** maintaining the **Apogée** scolarité database, institutional web portals, and QA workflows, while pursuing my **State Engineering degree in Computer Engineering at UPF** (after completing a Master's at ENCG Fès). Before that, I spent two years building academic digitalization tools at **ENS Fès** and five years writing **Python & Selenium** automation at **E-Market Solutions**.
+I currently work at **ENCG Fès (USMBA)** maintaining the **Apogée** scolarité database, institutional web portals, and QA workflows, alongside my **State Engineering program in Computer Engineering at UPF** (following a Master's at ENCG Fès). Before that, I spent two years building academic digitalization tools at **ENS Fès** and five years writing **Python & Selenium** automation at **E-Market Solutions**.
 
 I'm **ISTQB® CTFL certified**, so I care about testing what I ship, not just getting a prototype to run once.
 
@@ -61,8 +61,8 @@ I'm **ISTQB® CTFL certified**, so I care about testing what I ship, not just ge
 <details>
   <summary><strong>Version Française</strong></summary>
   <br/>
-  Développeur Full-Stack et technicien spécialisé en développement informatique basé à <strong>Fès, Maroc</strong>, avec plus de <strong>6 ans d'expérience</strong> entre digitalisation universitaire, développement web et automatisation.<br/><br/>
-  Actuellement à l'<strong>ENCG Fès (USMBA)</strong> (exploitation et fiabilisation de la base <strong>Apogée</strong>, portails web et QA) après l'<strong>ENS Fès</strong> et <strong>E-Market Solutions</strong>, je prépare le diplôme d'<strong>Ingénieur d'État en Génie Informatique à l'UPF</strong> en complément d'un <strong>Master de l'ENCG Fès</strong>. Certifié <strong>ISTQB® Foundation Level (GASQ)</strong>.
+  <strong>Ingénieur en Génie Informatique</strong> et <strong>Développeur Full-Stack</strong> basé à <strong>Fès, Maroc</strong>, avec plus de <strong>6 ans d'expérience</strong> en développement logiciel, digitalisation universitaire et automatisation.<br/><br/>
+  Actuellement à l'<strong>ENCG Fès (USMBA)</strong> (exploitation et fiabilisation de la base <strong>Apogée</strong>, portails web et QA) après l'<strong>ENS Fès</strong> et <strong>E-Market Solutions</strong>, en cycle <strong>Ingénieur d'État en Génie Informatique à l'UPF</strong> en complément d'un <strong>Master de l'ENCG Fès</strong>. Certifié <strong>ISTQB® Foundation Level (GASQ)</strong>.
 </details>
 
 <br/>
@@ -125,18 +125,6 @@ I'm **ISTQB® CTFL certified**, so I care about testing what I ship, not just ge
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/architecture-flow.svg"/>
     <source media="(prefers-color-scheme: light)" srcset=".github/assets/architecture-flow-light.svg"/>
     <img src=".github/assets/architecture-flow.svg" alt="Stack: Client & UI -> API & Backend -> Data & Applied AI -> ISTQB QA & Production" width="100%"/>
-  </picture>
-</p>
-
-<br/>
-
-### Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/radouane99/radouane99/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/radouane99/radouane99/output/github-contribution-grid-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/radouane99/radouane99/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Activity" width="100%"/>
   </picture>
 </p>
 
