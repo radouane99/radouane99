@@ -1,0 +1,186 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-label="Radouane EL-ASRI — Asymmetric Bento Showcase: 6+ Years Experience, 3x AI Hackathons, ISTQB CTFL, ENCG ERP, Dual Academic Track">
+  <defs>
+    <style>
+      @keyframes pulseRing {
+        0% { r: 4; opacity: 0.9; }
+        70% { r: 11; opacity: 0; }
+        100% { r: 11; opacity: 0; }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -36; }
+      }
+      .pulse-ring { animation: pulseRing 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) infinite; }
+      .flow-line { stroke-dasharray: 6 6; animation: dashFlow 1.8s linear infinite; }
+    </style>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="tileBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="spotlightBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="55%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="72%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#CBD5E1" fill-opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="1099" height="429" rx="18" fill="url(#canvasBg)" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="1" y="1" width="1098" height="428" rx="17" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="1098" height="428" rx="17" fill="url(#topGlow)"/>
+
+  <!-- ══════════ ROW 1 (ASYMMETRIC: 620px + 420px) ══════════ -->
+
+  <!-- BENTO 1 (Wide Impact & Trajectory Card): x=22, y=22, w=620, h=208 -->
+  <g transform="translate(22, 22)">
+    <rect width="620" height="208" rx="14" fill="url(#tileBg)" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="22" y="20" width="146" height="22" rx="11" fill="#D1FAE5" stroke="#10B981" stroke-opacity="0.45"/>
+    <circle cx="35" cy="31" r="3.2" fill="#10B981"/>
+    <circle cx="35" cy="31" r="4" fill="none" stroke="#10B981" stroke-width="1.5" class="pulse-ring"/>
+    <text x="46" y="34.5" fill="#047857" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.6">PRODUCTION TRACK</text>
+
+    <text x="598" y="35" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5">FÈS, MOROCCO · EN / FR / AR</text>
+
+    <!-- Big Stat + Editorial Copy -->
+    <text x="22" y="96" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800">6+</text>
+    <text x="86" y="79" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700">Years Shipping Real Software &amp; IT Systems</text>
+    <text x="86" y="101" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Bridging institutional university IT (ENCG Fès · ENS Fès) with enterprise automation &amp; AI.</text>
+
+    <!-- Live Trajectory Sparkline -->
+    <line x1="36" y1="154" x2="578" y2="154" stroke="#CBD5E1" stroke-width="2"/>
+    <line x1="36" y1="154" x2="578" y2="154" stroke="url(#emeraldGrad)" stroke-width="2" class="flow-line"/>
+
+    <!-- Node 1: 2019 -->
+    <circle cx="36" cy="154" r="5" fill="#FFFFFF" stroke="#14B8A6" stroke-width="2"/>
+    <text x="36" y="140" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600">2019</text>
+    <text x="36" y="176" fill="#334155" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">InnovaPlus</text>
+    <text x="36" y="191" fill="#64748B" font-family="'Segoe UI', sans-serif" font-size="10.5">WinDev · SQL</text>
+
+    <!-- Node 2: 2019-2024 -->
+    <circle cx="206" cy="154" r="5" fill="#FFFFFF" stroke="#14B8A6" stroke-width="2"/>
+    <text x="206" y="140" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600">2019–24</text>
+    <text x="206" y="176" text-anchor="middle" fill="#334155" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">E-Market Solutions</text>
+    <text x="206" y="191" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', sans-serif" font-size="10.5">Python · Selenium</text>
+
+    <!-- Node 3: 2024-2026 -->
+    <circle cx="394" cy="154" r="5.5" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+    <text x="394" y="140" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600">2024–26</text>
+    <text x="394" y="176" text-anchor="middle" fill="#334155" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">ENS Fès</text>
+    <text x="394" y="191" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', sans-serif" font-size="10.5">Academic Web Platform</text>
+
+    <!-- Node 4: 2026 NOW -->
+    <circle cx="578" cy="154" r="6" fill="#10B981"/>
+    <circle cx="578" cy="154" r="6" fill="none" stroke="#059669" stroke-width="1.6" class="pulse-ring"/>
+    <text x="578" y="140" text-anchor="end" fill="#059669" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="700">2026 · NOW</text>
+    <text x="578" y="176" text-anchor="end" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="700">ENCG Fès (USMBA)</text>
+    <text x="578" y="191" text-anchor="end" fill="#059669" font-family="'Segoe UI', sans-serif" font-size="10.5">Apogée · Portal &amp; QA</text>
+  </g>
+
+  <!-- BENTO 2 (Spotlight AI Hackathon Podium): x=658, y=22, w=420, h=208 -->
+  <g transform="translate(658, 22)">
+    <rect width="420" height="208" rx="14" fill="url(#spotlightBg)" stroke="#10B981" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="22" y="34" fill="#059669" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">COMPETITIVE AI TRACK RECORD</text>
+    <text x="398" y="34" text-anchor="end" fill="#B45309" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700">3× HONOREE</text>
+
+    <!-- Award Row 1: Gemma 1st Place -->
+    <rect x="20" y="50" width="380" height="44" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-opacity="0.45"/>
+    <rect x="30" y="60" width="44" height="24" rx="6" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-opacity="0.6"/>
+    <text x="52" y="76" text-anchor="middle" fill="#047857" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700">1ST</text>
+    <text x="86" y="69" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Build with Gemma Hackathon</text>
+    <text x="86" y="85" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="11">Technopark Casablanca · Google Gemma &amp; AI Crafters</text>
+
+    <!-- Award Row 2: NASA Space Apps -->
+    <rect x="20" y="102" width="380" height="44" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-opacity="0.35"/>
+    <rect x="30" y="112" width="44" height="24" rx="6" fill="#14B8A6" fill-opacity="0.18" stroke="#14B8A6" stroke-opacity="0.5"/>
+    <text x="52" y="128" text-anchor="middle" fill="#0F766E" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700">NASA</text>
+    <text x="86" y="121" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">2026 NASA Space Apps Challenge</text>
+    <text x="86" y="137" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="11">Galactic Problem Solver · Official NASA Certification</text>
+
+    <!-- Award Row 3: Rally IA -->
+    <rect x="20" y="154" width="380" height="40" rx="10" fill="#F0FDFA" stroke="#CBD5E1"/>
+    <rect x="30" y="162" width="44" height="24" rx="6" fill="#059669" fill-opacity="0.15" stroke="#059669" stroke-opacity="0.4"/>
+    <text x="52" y="178" text-anchor="middle" fill="#047857" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700">MA</text>
+    <text x="86" y="172" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="12.8" font-weight="700">Rally IA Future Lab — Merzouga</text>
+    <text x="86" y="187" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="10.8">Selected National Talent · Sovereign AI Made in Morocco</text>
+  </g>
+
+  <!-- ══════════ ROW 2 (3 ASYMMETRIC SPECIALIST TILES: 340px + 372px + 312px) ══════════ -->
+
+  <!-- BENTO 3 (ISTQB Certified QA): x=22, y=246, w=340, h=162 -->
+  <g transform="translate(22, 246)">
+    <rect width="340" height="162" rx="14" fill="url(#tileBg)" stroke="#CBD5E1" stroke-width="1"/>
+    <!-- Shield Vector -->
+    <rect x="20" y="20" width="40" height="40" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-opacity="0.45"/>
+    <g stroke="#059669" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 40 28 L 50 32.5 V 40 C 50 46 45.5 50 40 52 C 34.5 50 30 46 30 40 V 32.5 Z"/>
+      <path d="M 36 40 L 38.8 42.8 L 44.5 37"/>
+    </g>
+    <text x="74" y="36" fill="#059669" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">QUALITY ENGINEERING</text>
+    <text x="74" y="56" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="700">ISTQB® Certified CTFL</text>
+
+    <text x="20" y="88" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="12.4">GASQ-certified QA discipline applied to</text>
+    <text x="20" y="106" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="12.4">every release — automated Python/Selenium</text>
+    <text x="20" y="124" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="12.4">E2E test suites eliminating human error.</text>
+
+    <rect x="20" y="138" width="96" height="4" rx="2" fill="url(#emeraldGrad)"/>
+  </g>
+
+  <!-- BENTO 4 (Flagship ERP Architecture): x=378, y=246, w=372, h=162 -->
+  <g transform="translate(378, 246)">
+    <rect width="372" height="162" rx="14" fill="url(#tileBg)" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="20" y="34" fill="#0D9488" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">FLAGSHIP SYSTEM ARCHITECTURE</text>
+    <text x="352" y="34" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">PFA 2025/26</text>
+
+    <text x="20" y="62" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="17.5" font-weight="700">ENCG ERP · UPF × USMBA</text>
+    <text x="20" y="84" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="12.3">End-to-end university digitalization: scolarité,</text>
+    <text x="20" y="102" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="12.3">grades, deliberations, attestations &amp; RBAC portals.</text>
+
+    <!-- Mini Architecture Pills -->
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="10.2" fill="#047857">
+      <rect x="20" y="120" width="66" height="24" rx="6" fill="#ECFDF5" stroke="#14B8A6" stroke-opacity="0.4"/>
+      <text x="53" y="136" text-anchor="middle">React TS</text>
+
+      <rect x="94" y="120" width="66" height="24" rx="6" fill="#ECFDF5" stroke="#14B8A6" stroke-opacity="0.4"/>
+      <text x="127" y="136" text-anchor="middle">Node.js</text>
+
+      <rect x="168" y="120" width="84" height="24" rx="6" fill="#ECFDF5" stroke="#14B8A6" stroke-opacity="0.4"/>
+      <text x="210" y="136" text-anchor="middle">PostgreSQL</text>
+
+      <rect x="260" y="120" width="76" height="24" rx="6" fill="#ECFDF5" stroke="#14B8A6" stroke-opacity="0.4"/>
+      <text x="298" y="136" text-anchor="middle">Supabase</text>
+    </g>
+  </g>
+
+  <!-- BENTO 5 (Dual Engineering + Business DNA): x=766, y=246, w=312, h=162 -->
+  <g transform="translate(766, 246)">
+    <rect width="312" height="162" rx="14" fill="url(#tileBg)" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="20" y="34" fill="#059669" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">HYBRID DNA</text>
+    <text x="20" y="62" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="700">Engineering + Business</text>
+
+    <g font-family="'Segoe UI', sans-serif" font-size="12">
+      <circle cx="26" cy="86" r="3" fill="#10B981"/>
+      <text x="38" y="90" fill="#334155"><tspan font-weight="600" fill="#0F172A">State Engineer CS</tspan> · UPF (2025–28)</text>
+
+      <circle cx="26" cy="110" r="3" fill="#14B8A6"/>
+      <text x="38" y="114" fill="#334155"><tspan font-weight="600" fill="#0F172A">Master Business Eng.</tspan> · ENCG (2022)</text>
+
+      <circle cx="26" cy="134" r="3" fill="#059669"/>
+      <text x="38" y="138" fill="#334155"><tspan font-weight="600" fill="#0F172A">CS &amp; Networks</tspan> · EFET + ISTA NTIC</text>
+    </g>
+  </g>
+</svg>
+

@@ -1,7 +1,13 @@
 <!--
   RADOUANE EL-ASRI (@radouane99) — EDITORIAL ENGINEERING DOSSIER
   Portfolio: https://radouane.elasri.cloud
-  Design: Obsidian & Emerald · Keynote Masthead · Animated Architectural SVGs · Zero External Stat Cards
+  Features:
+    - Keynote Masthead & Bespoke Adaptive Dark/Light SVG Theme (<picture>)
+    - Animated Asymmetric Bento Grid, System Architecture Pipeline & Milestone Timeline
+    - Verified Field Proof Gallery (Real Certificates & Flagship PFA Deliverable)
+    - Interactive <details> Engineering Case Studies (EN / FR)
+    - Automated Daily Emerald Contribution Snake (.github/workflows/snake.yml)
+    - Digital Engineer Contact Pass with Live Rally IA Field Portrait & Scannable QR
 -->
 
 <p align="center">
@@ -10,32 +16,65 @@
   </a>
 </p>
 
-<!-- Custom Bespoke Navbar (Zero Generic Shields) -->
+<!-- Adaptive Dark / Light Bespoke Navbar Pills (Zero Generic Shields) -->
 <p align="center">
-  <a href="https://radouane.elasri.cloud"><img src=".github/assets/pill-portfolio.svg" height="36" alt="Portfolio — radouane.elasri.cloud"/></a>
+  <a href="https://radouane.elasri.cloud">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/pill-portfolio-light.svg"/>
+      <img src=".github/assets/pill-portfolio.svg" height="36" alt="Portfolio — radouane.elasri.cloud"/>
+    </picture>
+  </a>
   &nbsp;
-  <a href="https://linkedin.com/in/radouane-elasri"><img src=".github/assets/pill-linkedin.svg" height="36" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/radouane-elasri">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/pill-linkedin-light.svg"/>
+      <img src=".github/assets/pill-linkedin.svg" height="36" alt="LinkedIn"/>
+    </picture>
+  </a>
   &nbsp;
-  <a href="mailto:radouane.elasri@usmba.ac.ma"><img src=".github/assets/pill-email.svg" height="36" alt="Email"/></a>
+  <a href="mailto:radouane.elasri@usmba.ac.ma">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/pill-email-light.svg"/>
+      <img src=".github/assets/pill-email.svg" height="36" alt="Email"/>
+    </picture>
+  </a>
   &nbsp;
-  <a href="https://wa.me/212609365349"><img src=".github/assets/pill-whatsapp.svg" height="36" alt="WhatsApp"/></a>
+  <a href="https://wa.me/212609365349">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/pill-whatsapp-light.svg"/>
+      <img src=".github/assets/pill-whatsapp.svg" height="36" alt="WhatsApp"/>
+    </picture>
+  </a>
 </p>
 
 <br/>
 
-<!-- ═══════════════ ACT I · ASYMMETRIC BENTO SHOWCASE ═══════════════ -->
+<!-- ═══════════════ ACT I · ADAPTIVE ANIMATED BENTO SHOWCASE ═══════════════ -->
 
 <p align="center">
-  <img src=".github/assets/bento-showcase.svg" alt="Radouane EL-ASRI — 6+ Years Production Track, 3x AI Hackathon Honoree, ISTQB CTFL, ENCG ERP, Hybrid Engineering & Business DNA" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/bento-showcase-light.svg"/>
+    <img src=".github/assets/bento-showcase.svg" alt="Radouane EL-ASRI — 6+ Years Production Track, 3x AI Hackathon Honoree, ISTQB CTFL, ENCG ERP, Hybrid Engineering & Business DNA" width="100%"/>
+  </picture>
 </p>
 
 <br/>
 
-<!-- ═══════════════ ACT II · INTERACTIVE ENGINEERING DOSSIERS ═══════════════ -->
+<!-- ═══════════════ ACT II · VERIFIED FIELD PROOF GALLERY ═══════════════ -->
 
-### Selected Engineering Case Studies
+<p align="center">
+  <a href="https://radouane.elasri.cloud/certificates">
+    <img src=".github/assets/verified-proof-strip.png" alt="Verified Field Proof: ENCG ERP PFA, Build with Gemma Hackathon 1st Place, NASA Space Apps Galactic Problem Solver, Rally IA Future Lab Merzouga" width="100%"/>
+  </a>
+</p>
 
-> Click any dossier below to inspect architecture, scope, and verified outcomes — or explore the full interactive showcase on **[radouane.elasri.cloud ↗](https://radouane.elasri.cloud)**.
+<br/>
+
+<!-- ═══════════════ ACT III · INTERACTIVE ENGINEERING DOSSIERS ═══════════════ -->
+
+### Engineering Case Studies & Bilingual Dossier
+
+> Expand any dossier below for architecture & outcomes — or explore live demos and verified credentials on **[radouane.elasri.cloud ↗](https://radouane.elasri.cloud)**.
 
 <details open>
   <summary><strong><code>01</code> &nbsp; ENCG ERP — Institutional Academic &amp; Scolarité ERP</strong> &nbsp;·&nbsp; <em>UPF × ENCG Fès (USMBA) · Flagship PFA</em></summary>
@@ -89,37 +128,54 @@
 
 <br/>
 
-<!-- ═══════════════ ACT III · ANIMATED SYSTEM PIPELINE ═══════════════ -->
+<!-- ═══════════════ ACT IV · ANIMATED SYSTEM PIPELINE & TIMELINE ═══════════════ -->
 
 <p align="center">
-  <img src=".github/assets/architecture-flow.svg" alt="End-to-End System Architecture Stack: Client & UI -> API & Backend -> Data & Applied AI -> ISTQB QA & Production" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/architecture-flow-light.svg"/>
+    <img src=".github/assets/architecture-flow.svg" alt="End-to-End System Architecture Stack: Client & UI -> API & Backend -> Data & Applied AI -> ISTQB QA & Production" width="100%"/>
+  </picture>
 </p>
 
 <br/>
 
-<!-- ═══════════════ ACT IV · MILESTONE TIMELINE ═══════════════ -->
-
 <p align="center">
-  <img src=".github/assets/career-timeline.svg" alt="Career & Academic Milestone Timeline from 2017 to 2028" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/career-timeline-light.svg"/>
+    <img src=".github/assets/career-timeline.svg" alt="Career & Academic Milestone Timeline from 2017 to 2028" width="100%"/>
+  </picture>
 </p>
 
 <br/>
 
-<!-- ═══════════════ ACT V · MINIMALIST EDITORIAL COLOPHON ═══════════════ -->
-
----
+<!-- ═══════════════ ACT V · AUTOMATED EMERALD CONTRIBUTION SNAKE ═══════════════ -->
 
 <p align="center">
-  <strong>Building reliable software, custom ERPs, open-weight AI &amp; ISTQB-certified QA — from Fès, Morocco to anywhere.</strong><br/>
-  <sub><em>Available for Full-Stack / ERP architecture, AI integration, QA automation &amp; high-impact collaborations.</em></sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/radouane99/radouane99/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/radouane99/radouane99/output/github-contribution-grid-snake.svg"/>
+    <img alt="Radouane EL-ASRI — Automated Emerald Contribution Snake" src="https://raw.githubusercontent.com/radouane99/radouane99/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  </picture>
+</p>
+
+<br/>
+
+<!-- ═══════════════ ACT VI · DIGITAL ENGINEER PASS & QR ═══════════════ -->
+
+<p align="center">
+  <a href="https://radouane.elasri.cloud">
+    <img src=".github/assets/digital-pass.png" alt="Radouane EL-ASRI — Digital Engineer Pass & Scannable Portfolio QR Code" width="100%"/>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://radouane.elasri.cloud"><strong>Portfolio ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/radouane-elasri"><strong>LinkedIn ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:radouane.elasri@usmba.ac.ma"><strong>radouane.elasri@usmba.ac.ma ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://radouane.elasri.cloud/certificates"><strong>Verified Certificates ↗</strong></a>
+  <sub>
+    <a href="https://radouane.elasri.cloud"><strong>Portfolio ↗</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://linkedin.com/in/radouane-elasri"><strong>LinkedIn ↗</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="mailto:radouane.elasri@usmba.ac.ma"><strong>radouane.elasri@usmba.ac.ma ↗</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://radouane.elasri.cloud/certificates"><strong>Official Certificates ↗</strong></a>
+  </sub>
 </p>
