@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="126" viewBox="0 0 1100 126" role="img" aria-label="Radouane EL-ASRI — Engineering reliable software, intelligent AI workflows, and institutional impact.">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070D11"/>
+      <stop offset="50%" stop-color="#0B171E"/>
+      <stop offset="100%" stop-color="#070D11"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.04"/>
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.04"/>
+    </linearGradient>
+    <pattern id="fGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#162934" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <clipPath id="roundClip">
+      <rect x="0.5" y="0.5" width="1099" height="125" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+    <rect x="0" y="0" width="1100" height="126" fill="url(#footerBg)"/>
+    <rect x="0" y="0" width="1100" height="126" fill="url(#fGrid)"/>
+
+    <path d="M 0 92 C 220 62, 420 118, 660 88 C 860 64, 980 100, 1100 80 L 1100 126 L 0 126 Z" fill="url(#wave1)"/>
+    <path d="M 0 104 C 280 122, 520 74, 790 102 C 940 116, 1030 92, 1100 96 L 1100 126 L 0 126 Z" fill="url(#wave2)"/>
+    <path d="M 0 92 C 220 62, 420 118, 660 88 C 860 64, 980 100, 1100 80" fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1099" height="125" rx="14" fill="none" stroke="#1B303B" stroke-width="1"/>
+
+  <g stroke="#10B981" stroke-opacity="0.5" stroke-width="1.2" fill="none">
+    <path d="M 16 26 V 16 H 26"/>
+    <path d="M 1074 16 H 1084 V 26"/>
+    <path d="M 16 100 V 110 H 26"/>
+    <path d="M 1074 110 H 1084 V 100"/>
+  </g>
+
+  <text x="550" y="50" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-style="italic" font-weight="500">"Great software is built through curiosity, engineering discipline, and real-world impact."</text>
+
+  <text x="550" y="80" text-anchor="middle" fill="#34D399" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">RADOUANE EL-ASRI  ·  RADOUANE.ELASRI.CLOUD  ·  FÈS, MOROCCO</text>
+</svg>
